@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Dashboard</title>
+    <link rel="stylesheet" href="assests/style.css" />
+</head>
+
+<body>
+    <!-- Navbar -->
+    <div class="navbar">
+        <div class="navbar-left">
+            <div class="menu-toggle" onclick="toggleSidebar()">☰</div>
+            <div class="search-bar">
+                <span style="color: #9ca3af;">🔍</span>
+                <input type="text" placeholder="Search anything...">
+            </div>
+        </div>
+        <div class="navbar-right">
+            <div class="nav-icon">
+                🔔
+                <div class="notification-badge"></div>
+            </div>
+            <div class="nav-icon">💬</div>
+            <div class="nav-icon">⚙️</div>
+            <div class="user-profile">
+                <div class="avatar">Al</div>
+                <div class="user-name">Alpha</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Sidebar -->
+    <div class="sidebar" id="sidebar">
+        <div class="sidebar-section">
+            <div class="sidebar-title">Main Menu</div>
+            <div class="sidebar-item active">
+                <span class="sidebar-icon">📊</span>
+                <span>Dashboard</span>
+            </div>
+            <div class="sidebar-item">
+                <span class="sidebar-icon">📈</span>
+                <span>Analytics</span>
+            </div>
+            <div class="sidebar-item">
+                <span class="sidebar-icon">👥</span>
+                <span>Users</span>
+            </div>
+            <div class="sidebar-item">
+                <span class="sidebar-icon">📦</span>
+                <span>Products</span>
+            </div>
+            <div class="sidebar-item">
+                <span class="sidebar-icon">💰</span>
+                <span>Sales</span>
+            </div>
+        </div>
+
+        <div class="sidebar-section">
+            <div class="sidebar-title">Tools</div>
+            <div class="sidebar-item">
+                <span class="sidebar-icon">📧</span>
+                <span>Messages</span>
+            </div>
+            <div class="sidebar-item">
+                <span class="sidebar-icon">📅</span>
+                <span>Calendar</span>
+            </div>
+            <div class="sidebar-item">
+                <span class="sidebar-icon">📝</span>
+                <span>Reports</span>
+            </div>
+        </div>
+
+        <div class="sidebar-section">
+            <div class="sidebar-title">Settings</div>
+            <div class="sidebar-item">
+                <span class="sidebar-icon">⚙️</span>
+                <span>Preferences</span>
+            </div>
+            <div class="sidebar-item">
+                <span class="sidebar-icon">🔒</span>
+                <span>Security</span>
+            </div>
+            <div class="sidebar-item">
+                <span class="sidebar-icon">❓</span>
+                <span>Help & Support</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <div class="main-content" id="mainContent">
+        <div class="page-header">
+            <div class="page-title">Dashboard Overview</div>
+            <div class="page-subtitle">Welcome back! Here's what's happening today.</div>
+        </div>
+
+        <!-- Stats Grid -->
+        <div class="stats-grid">
+            <div class="stat-card">
+                <div class="stat-header">
+                    <div class="stat-icon icon-blue">💵</div>
+                    <div class="stat-trend trend-up">↑ 12.5%</div>
+                </div>
+                <div class="stat-title">Total Revenue</div>
+                <div class="stat-value">$54,239</div>
+                <div class="stat-description">+$2,847 from last month</div>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-header">
+                    <div class="stat-icon icon-green">👥</div>
+                    <div class="stat-trend trend-up">↑ 8.2%</div>
+                </div>
+                <div class="stat-title">Active Users</div>
+                <div class="stat-value">8,542</div>
+                <div class="stat-description">+648 new users</div>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-header">
+                    <div class="stat-icon icon-orange">📦</div>
+                    <div class="stat-trend trend-down">↓ 2.1%</div>
+                </div>
+                <div class="stat-title">Total Orders</div>
+                <div class="stat-value">1,247</div>
+                <div class="stat-description">-28 from last week</div>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-header">
+                    <div class="stat-icon icon-purple">⚡</div>
+                    <div class="stat-trend trend-up">↑ 15.3%</div>
+                </div>
+                <div class="stat-title">Performance</div>
+                <div class="stat-value">95.2%</div>
+                <div class="stat-description">System uptime</div>
+            </div>
+        </div>
+
+        <!-- Content Grid -->
+        <div class="content-grid">
+
+            <!-- Table -->
+            <div class="table-container">
+                <div class="table-header">
+                    <div class="table-title">Recent Users</div>
+                    <div class="table-actions">
+                        <button class="btn btn-secondary">Export</button>
+                        <button class="btn btn-primary">Add New</button>
+                    </div>
+                </div>
+
+
+                <div class="table">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Name</th>
+                                <th>Age</th>
+                                <th>Email</th>
+                                <th>City</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <td>Asha Patel</td>
+                                <td>24</td>
+                                <td>asha@example.com</td>
+                                <td>Mumbai</td>
+                            </tr>
+
+                            <tr>
+                                <td>Ravi Kumar</td>
+                                <td>29</td>
+                                <td>ravi@example.com</td>
+                                <td>Bengaluru</td>
+                            </tr>
+
+                            <tr>
+                                <td>Priya Sharma</td>
+                                <td>27</td>
+                                <td>priya@example.com</td>
+                                <td>Delhi</td>
+                            </tr>
+                        </tbody>
+
+                    </table>
+                </div>
+
+            </div>
+
+
+            <div class="chart-card">
+                <div class="card-header">
+                    <div class="card-title">Recent Activity</div>
+                </div>
+                <div class="activity-list">
+                    <div class="activity-item">
+                        <div class="activity-icon icon-blue">✓</div>
+                        <div class="activity-content">
+                            <div class="activity-text">New order received</div>
+                            <div class="activity-time">2 minutes ago</div>
+                        </div>
+                    </div>
+                    <div class="activity-item">
+                        <div class="activity-icon icon-green">💰</div>
+                        <div class="activity-content">
+                            <div class="activity-text">Payment processed</div>
+                            <div class="activity-time">15 minutes ago</div>
+                        </div>
+                    </div>
+                    <div class="activity-item">
+                        <div class="activity-icon icon-orange">👤</div>
+                        <div class="activity-content">
+                            <div class="activity-text">New user registered</div>
+                            <div class="activity-time">1 hour ago</div>
+                        </div>
+                    </div>
+                    <div class="activity-item">
+                        <div class="activity-icon icon-purple">📧</div>
+                        <div class="activity-content">
+                            <div class="activity-text">Email campaign sent</div>
+                            <div class="activity-time">3 hours ago</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="assests/script.js" />
+</body>
+
+</html>
